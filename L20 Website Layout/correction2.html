@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      /*រក្សាទំំដើមនៃ Width ទោះបីប្រើ padding ឬ border ក៏ដោយ*/
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        /*លុប default space របស់ browser*/
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background-color: #f1f1f1;
+        padding: 10px;
+        text-align: center;
+      }
+      /* Style the topnav */
+      ul.topnav {
+        display: flex; /*ដាក់ menu ជា row (ជួរដេក)*/
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: #333333;
+      }
+      /* Style links in topnav */
+      ul.topnav li a {
+        display: block;
+        color: #f1f1f1;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+      /* Change color on hover */
+      ul.topnav li a:hover {
+        background-color: #dddddd;
+        color: black;
+      }
+      /*Main Layout: បម្លែង Contents ក្នុង div ទៅជាជួរដេក*/
+      div.flex-container {
+        display: flex;
+        flex-direction: row;
+        margin: 10px;
+      } 
+      /* Style the footer */
+      footer {
+        position: fixed;
+        bottom: 0px;
+        width: 100%;
+        background-color: #d5d3d3;
+        padding: 8px;
+        text-align: center;
+      }
+      /*ពេល Screen <=600px(Mobile) វានឹងប្តូរពី row->column)*/
+      @media screen and (max-width: 600px) {
+        div.flex-container {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>My Header</h1>
+      <p>Resize the browser window to see the responsive effect.</p>
+    </header>
+    <ul class="topnav">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">News</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <div class="flex-container">
+      <div>
+        <h2>Side</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna.
+        </p>
+      </div>
+      <div>
+        <h2>Main Content</h2>
+        <p>
+          Lorem ipsum dolor sit amet,...
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit
+          amet pretium urna. Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque eum explicabo, laboriosam omnis praesentium perferendis recusandae, neque tenetur amet reprehenderit cum doloremque sint autem? Facere dicta architecto voluptates, neque quae incidunt, beatae quos quaerat consectetur suscipit magnam porro! Quam exercitationem doloribus facere? Id qui, accusantium autem error aliquid, vel enim at deserunt quis doloremque eligendi voluptatum odio modi tempore neque mollitia aliquam reiciendis. Modi ipsa quibusdam velit molestiae placeat pariatur obcaecati. Atque vitae quas similique nobis unde excepturi error harum corporis, ipsum, facilis officiis cupiditate fuga voluptatibus nisi possimus sunt optio, dolorum delectus tenetur tempora! Quod voluptatum aut neque eveniet repellendus quaerat? Molestiae, mollitia aliquam inventore, nesciunt velit magnam neque, deleniti temporibus et dolore beatae eius exercitationem minima commodi blanditiis harum repellat vitae aliquid rem molestias itaque quidem voluptatibus a. Quos voluptatum, ipsum error omnis voluptate a! Culpa cum magnam, in consequatur numquam, sit aspernatur, doloremque ullam ratione debitis rerum maiores hic amet voluptatibus id. Maiores amet ab iusto aspernatur autem facere, unde adipisci similique perspiciatis optio quidem quaerat reiciendis debitis repudiandae recusandae tempore aliquid nesciunt assumenda nam dolore aperiam fuga explicabo illo! Quisquam ipsam veritatis reprehenderit itaque magni rerum illo eos accusamus nulla omnis dicta eaque quae exercitationem, cupiditate consequatur cum doloremque fugit totam obcaecati nisi nostrum impedit. Sit voluptas libero, autem natus incidunt id dolor ipsa neque recusandae commodi doloremque consequatur, voluptatem quae ducimus nostrum sequi eaque aspernatur iure rerum mollitia blanditiis ratione modi. Sunt, quasi ipsam porro soluta, maxime nobis iusto voluptates illum unde ullam cupiditate suscipit commodi aperiam consectetur quo alias aut voluptas nihil vero corrupti natus dolor voluptatem? Saepe fuga repellat blanditiis iste assumenda, eaque incidunt vitae, quia provident, eos praesentium illum velit cumque quos. Quibusdam doloribus ratione, obcaecati voluptatum architecto quos quae quia, quasi aliquid voluptatem provident rem soluta similique veniam, adipisci atque iusto omnis fugit laborum corrupti distinctio rerum perferendis eaque? Fugiat illo quas esse ad explicabo! Adipisci aut porro sapiente ea non ratione vel dolorem officiis culpa veritatis natus voluptates perferendis rem voluptatum, illum dicta! Dolor tempora cum dolorum porro suscipit quasi neque possimus ullam hic aspernatur eum consectetur beatae maxime ratione aliquam sunt consequuntur reiciendis temporibus excepturi perferendis, aut animi iste nisi! Quod quis minima, in hic sunt fugiat deserunt facere velit quidem blanditiis eveniet ratione dolorum pariatur, beatae molestias dolorem nostrum ex. Vitae voluptates quibusdam nobis facilis beatae impedit. Quae, et rerum vitae quaerat quia non recusandae a labore odio voluptates accusantium inventore consectetur ducimus quis alias at. Atque repellendus deserunt, laborum nobis delectus maiores deleniti ducimus minima vel quas, commodi nisi assumenda, rerum aliquam possimus consequuntur quibusdam dolor natus odit ea sed nemo blanditiis doloremque! Obcaecati quaerat et laboriosam quidem delectus ipsam voluptatibus adipisci! Cumque, impedit provident odio, iure aut vel quisquam, ullam laboriosam magnam a unde reprehenderit tempore aperiam sint dicta labore? Doloremque eum perferendis ex, iure quaerat saepe fugiat reiciendis neque laudantium praesentium tempora rerum perspiciatis eaque obcaecati quae dicta. Quo sunt autem praesentium explicabo voluptas, tenetur rerum repudiandae consequatur nulla corporis voluptatem recusandae error libero ut sit cupiditate reiciendis esse doloribus molestiae veritatis illo consequuntur repellat quidem voluptates! Excepturi magnam maiores molestiae ipsam ullam fugit soluta non repellat quisquam, quas nihil dolores autem? Voluptatum odit corporis qui facere laborum, nemo enim expedita commodi inventore accusantium, officiis natus repellendus non libero ipsam dolores iure. Nemo veniam veritatis officiis vero sint debitis odit. Dolorum commodi dolore laborum beatae eaque. Laudantium beatae maiores culpa aliquid aspernatur architecto asperiores illo unde aperiam commodi corrupti molestias neque est cumque, tempore, minima nulla? Necessitatibus cumque praesentium modi dicta doloribus nisi illum libero, repudiandae vel sed laudantium obcaecati atque id assumenda nam magni. Libero ipsam impedit necessitatibus perferendis assumenda temporibus, eius quibusdam dicta quae, ducimus laboriosam sit alias laborum? Adipisci dolore, saepe consectetur ipsa rerum, fugiat, qui nobis non consequatur maiores beatae reiciendis. Est, quidem quae! Cupiditate rerum illo saepe dolorem? Nam qui, voluptates, error culpa optio vero aliquid, quia vel distinctio sit eligendi iure! Beatae placeat nulla quo, deserunt iusto adipisci odit debitis sunt exercitationem eveniet ea hic recusandae necessitatibus quidem modi dolorem! Repellat dicta distinctio dolore a odio aperiam, ad deserunt alias dolorem illo quo recusandae officia repudiandae dolor tenetur nostrum impedit enim architecto aut. Enim nulla molestiae ipsam ipsum veritatis, sunt voluptatibus similique mollitia dolores, odit, blanditiis quis non dolorum. Porro consequatur earum eligendi fugit laudantium facere molestias a illo minima corrupti, dolorum tenetur aperiam quas, voluptate hic! Eveniet optio, facilis laboriosam perferendis sed earum! Similique porro accusamus totam laborum beatae suscipit, id hic veniam expedita amet exercitationem perferendis quod eius sapiente nisi dolorum nemo? Exercitationem quam provident veniam harum officiis voluptate dolores sint quia, maxime reiciendis dolor nisi itaque quae dignissimos inventore illum. Esse nam aliquam qui quis. Recusandae ipsam quas aspernatur. Nihil, velit quasi? Nobis minima aperiam nulla eveniet ducimus amet a tempora cumque laboriosam cum, rerum temporibus molestiae aut aspernatur! Cupiditate qui, similique deleniti labore esse animi necessitatibus aut consequuntur architecto voluptatibus, veritatis ab facere repellat. Odio, eos inventore? Atque fugiat illum qui quaerat fugit officia maxime dignissimos temporibus corporis sint eligendi ullam mollitia eveniet veniam quia autem esse ipsum vero beatae sunt cumque placeat, exercitationem culpa. Saepe, est quod fugiat numquam provident possimus facilis iusto, odio similique facere et fugit qui obcaecati veritatis. Ut cumque laboriosam reprehenderit nemo repudiandae similique perferendis architecto nam excepturi quia saepe voluptatem pariatur ipsum aliquid soluta, ad omnis magnam provident cupiditate molestiae fugit debitis a. Deleniti, atque laudantium perferendis veritatis possimus necessitatibus beatae ea, quo totam explicabo aperiam? Necessitatibus velit delectus ducimus quas, dolores iure, nam, officia porro deserunt nobis modi cum voluptas exercitationem quibusdam quis harum voluptatum autem quidem eveniet esse qui architecto enim saepe. Praesentium enim perspiciatis, veritatis, error nisi dolore ex mollitia fuga voluptates in nam, itaque odit aliquid a! Sint sit doloremque sapiente inventore provident qui officia! Inventore vel exercitationem, consequatur eaque quasi explicabo. Non totam delectus sunt quo rem cumque, iste perferendis, quasi quibusdam soluta error suscipit magnam eligendi veniam animi nihil voluptas accusantium? Perferendis, sed vitae? Ipsam voluptatum sed libero deleniti eos tempora repudiandae animi.
+        </p>
+      </div>
+      <div>
+        <h2>Side</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+        </p>
+      </div>
+    </div>
+    <footer>
+      <p>Fixed Footer</p>
+    </footer>
+  </body>
+</html>

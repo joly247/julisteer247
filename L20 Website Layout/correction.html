@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Content</title>
+
+    <style>
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0;
+        padding: 0;
+        padding-bottom: 50px;
+    }
+    header {
+        background-color: #f1f1f1;
+        padding: 10px;
+        text-align: center;
+    }
+    ul.topnav {
+        display: flex;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: #333333;
+    }
+    /* style links in topnav */
+    ul.topnav li a{
+        display: block;
+        color: #f1f1f1;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+    /* Change color on hover */
+    ul.topnav li a:hover {
+        background-color: #dddddd;
+        color: black;
+    }
+
+    div.flex-container{
+        display: flex;
+        flex-direction: row;
+        margin: 10px;
+    }
+
+    /* style footer */
+    footer{
+        position: fixed;
+        bottom: 0px;
+        left: 0px;   /*we can either put it or not it's still okay since we have already put margin and padding in BODY*/
+        width: 100%;
+        background-color: #f1f1f1;
+        padding: 8px;
+        text-align: center;
+    }
+
+    /* use media query and show the 3 columns vertically if screen width is less than 600px */
+    @media screen and (max-width: 600px){
+        div.flex-container{
+            flex-direction: column;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+    <header>
+        <h1>My Header</h1>
+        <p>Resize the browser window to see the responsive effect.</p>
+    </header>
+    <ul class="topnav">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+    <div class="flex-container">
+        <div>
+            <h2>Size</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo cum suscipit adipisci officiis deleniti architecto dolorum? Voluptatibus itaque ab recusandae.
+            </p>
+        </div>
+        <div>
+            <h2>Main Content</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, ad veniam! Id nostrum magni expedita, reiciendis veniam cupiditate porro sit laborum, est ea numquam blanditiis nemo doloremque sapiente inventore, velit tenetur perferendis facilis. Vitae doloremque sunt atque sint rerum mollitia, praesentium tenetur recusandae odit vel unde temporibus fuga quia perferendis sequi eius excepturi quisquam ullam quidem nostrum distinctio aspernatur quas qui corporis! Animi modi tenetur recusandae in vero quae repellat!
+            </p>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reprehenderit, necessitatibus perferendis quis molestias doloribus facilis minus placeat mollitia. Amet quaerat pariatur corporis magni expedita deleniti, excepturi labore illo, ab dolores aut provident ipsam dolorum eos dolor iste alias incidunt aliquid officia? Corrupti possimus eveniet dignissimos excepturi assumenda odio optio doloremque! Voluptates dolorem, architecto maiores ea dignissimos aspernatur ad soluta perferendis eaque. Doloremque perferendis necessitatibus dolores placeat beatae eaque sapiente! Dolorum!
+            </p>
+        </div>
+        <div>
+            <h2>Size</h2>
+            <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tenetur obcaecati consequatur ducimus dolor consequuntur quibusdam maiores ratione quaerat voluptates! Aliquam atque perferendis ducimus temporibus enim iusto nobis ab dicta doloremque.
+            </p>
+        </div>
+    </div>
+    <footer>
+        <p>Fixed Footer</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Trip</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+p {
+  text-align: justify;
+}
+
+/* Header */
+header {
+  font-size: 25px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 80px;
+  text-align: center;
+  text-shadow: 2px 2px 5px gray;
+  background-image: url(Angkor\ wat.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  background-color: #333;
+}
+
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  /* NOTE */
+}
+
+.side {
+  flex: 30%;
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+}
+
+/* Images */
+.image-box {
+  width: 100%;
+  height: 300px;
+  object-fit: cover; 
+  /* NOTE */
+  margin-bottom: 10px;
+}
+
+.small-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #add2f7;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  padding: 5px;
+  width: 100%;
+}
+
+Responsive
+@media screen and (max-width: 700px) {
+  .container,
+  .navbar {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <h1>Welcome to My TRIP</h1>
+  <h3>Welcome to <b>Cambodia</b></h3>
+</header>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="index.html">HOME</a>
+  <a href="food.html">ABOUT</a>
+  <a href="#">PLACE</a>
+  <a href="#">VIEW</a>
+</div>
+
+<!-- Content -->
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="side">
+    <h2>Angkor Wat</h2>
+    <h5>World heritage:</h5>
+    
+    
+    <img src="me.jpeg" alt="My Photo" class="image-box" />
+
+    <p>
+      <b><i>Angkor Wat</i></b> is a Theravada Buddhist temple complex and the largest religious complex in the world.
+    </p>
+
+    <h3>Places to visit:</h3>
+    <img src="img1.jpeg" class="small-img" />
+    <img src="img2.jpeg" class="small-img" />
+    <img src="img3.jpeg" class="small-img" />
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <h2>BANLUNG</h2>
+    <h5>13°44'48.5"N 107°00'16.3"E</h5>
+    <img src="post1.jpg" alt="Post Image" class="image-box" />
+
+    <p>
+      Banlung in northern Cambodia makes a great destination for travelers who enjoy being outdoors. Several tour companies offer overnight or multi-day trips into the jungles allowing adventuresome travelers to get up close and personal with nature.
+    </p>
+
+    <p>
+      They offer visitors the opportunity to view a variety of monkeys and other wildlife, though some visitors don't appreciate getting that close to leeches. A sorter trips to Yeak Laom Volcanic Lake offers the opportunity to see deep lakes as well as see Cambodian women doing traditional weaving.
+    </p>
+
+    <br>
+
+    <h2>SIHANOUKVILLE</h2>
+    <h5>10°38'08.0"N 103°38'00.8"E</h5>
+    <img src="post2.jpeg" alt="Post Image" class="image-box" />
+
+    <p>
+        This southern Cambodia city offers both sandy and rocky beaches.
+        Though none of Sihanoukville's beaches would qualify as southeast Asia's finest it is one of best places to visit in Cambodia after visiting all the Khmer and other attractions in the rest of the country. The beaches are popular with a variety of travelers from backpackers who stay in huts on the beach to those who prefer the luxury of five-star hotels. Snorkeling is popular on some of the offshore islands.
+    </p>
+
+    <p>
+      If water activities are not your thing, you can always rent a motor bike and check out the jungles surrounding Sihanoukville. And if you have the time, take a ride to pretty and pristine Ream National Park, which is an easy day trip from Sihanoukville and home to more than 200 different bird species.
+    </p>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  Visit Us: www.mytrip.com / Telegram: 093 246 333
+</footer>
+
+</body>
+</html>

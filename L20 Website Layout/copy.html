@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    height:300px;
+    background-image: url("Angkor wat.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    text-align:center;
+}
+
+header h1{
+    font-size:60px;
+    letter-spacing:3px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    background:#222;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    background:white;
+    color:black;
+}
+
+/* MAIN SECTION */
+.container{
+    width:90%;
+    margin:auto;
+    padding:50px 0;
+}
+
+/* ABOUT INTRO */
+.about-intro{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.about-intro h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about-intro p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* STORY SECTION */
+.story{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    align-items:center;
+    margin-bottom:50px;
+}
+
+.story img{
+    flex:1;
+    min-width:300px;
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.story-text{
+    flex:1;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.story-text h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.story-text p{
+    line-height:1.9;
+    text-align:justify;
+}
+
+/* CARDS */
+.card-section h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:320px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    line-height:1.7;
+    text-align:justify;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    background:#add2f7;
+    color:white;
+    position:fixed;
+    bottom:0;
+    left:0;
+    padding:5px;
+    width:100%;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:700px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    header h1{
+        font-size:40px;
+    }
+
+    .story{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>ABOUT US</h1>
+    <p>Sharing Cambodia With The World</p>
+</header>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="#">PLACE</a>
+    <a href="#">VIEW</a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- INTRO -->
+    <div class="about-intro">
+        <h2>Welcome To My Trip</h2>
+
+        <p>
+            My Trip is a simple travel website created to introduce the beauty
+            of Cambodia. From ancient temples to beaches and natural landscapes,
+            Cambodia offers unforgettable experiences for every traveler.
+        </p>
+    </div>
+
+    <!-- STORY -->
+    <div class="story">
+
+        <img src="me.jpeg" alt="About Me">
+
+        <div class="story-text">
+            <h2>Our Story</h2>
+
+            <p>
+                This website was inspired by my passion for traveling and exploring
+                beautiful places around Cambodia. I wanted to create a website that
+                shares famous tourist destinations and encourages people to discover
+                Cambodian culture and nature.
+            </p>
+
+            <br>
+
+            <p>
+                Through this project, visitors can learn more about places like
+                Angkor Wat, Banlung, and Sihanoukville. Every destination has its
+                own unique beauty, history, and adventure.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- DESTINATIONS -->
+    <div class="card-section">
+
+        <h2>Top Destinations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="img1.jpeg" alt="Temple">
+
+                <div class="card-content">
+                    <h3>Angkor Wat</h3>
+
+                    <p>
+                        The world-famous temple and one of Cambodia's greatest
+                        historical treasures.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="post1.jpg" alt="Banlung">
+
+                <div class="card-content">
+                    <h3>Banlung</h3>
+
+                    <p>
+                        A peaceful destination filled with waterfalls, forests,
+                        volcanic lakes, and wildlife.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="post2.jpeg" alt="Beach">
+
+                <div class="card-content">
+                    <h3>Sihanoukville</h3>
+
+                    <p>
+                        A coastal city known for beautiful beaches, islands,
+                        and relaxing sea views.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    Visit Us: www.mytrip.com | Telegram: 093 246 333
+</footer>
+
+</body>
+</html>
+
+
+

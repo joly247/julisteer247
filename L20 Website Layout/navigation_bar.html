@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0px;
+        padding: 0px;
+    }
+    header {
+        background-color: #f1f1f1;
+        padding: 10px;
+        text-align: center;
+    }
+    /* style the topnav */
+    ul.topnav{
+        display: flex;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        background-color: #333333;
+    }
+    /* Style links in topnav */
+    ul.topnav li a{
+        display: block;
+        color: #f1f1f1;
+        padding: 14px 16px;
+        text-decoration: none;
+
+        /* when we use list and we want to set padding for the list we have to use display block and padding together so it will display */
+    }
+    /* Change color on hover */
+    ul.topnav li a:hover{
+        background-color: #dddddd;
+        color: black;
+    }
+</style>
+<body>
+    <header>
+        <h1>My Header</h1>
+    </header>
+    <ul class="topnav">
+        <!-- if we use # in the link and we the link is in the bottom. if we click the link it will go to the top page. -->
+        <li><a href="#">Home</a></li>
+        <!-- for home here when we want to host a real website, we will have to use index link in order ti be recognize -->
+        <li><a href="#">News</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</body>
+</html>

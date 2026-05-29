@@ -1,0 +1,188 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* HEADER */
+header {
+  padding: 80px;
+  text-align: center;
+  text-shadow: 2px 2px 5px gray;
+  background-image: url("Angkor wat.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  color: white;
+}
+
+header h1{
+    font-size:60px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    background:#222;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+}
+
+.navbar a:hover{
+    background:white;
+    color:black;
+}
+
+/* MAIN CONTAINER */
+.container{
+    width:90%;
+    margin:auto;
+    padding:50px 0;
+}
+
+/* INTRO */
+.about-intro{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.about-intro h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about-intro p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* STORY */
+.story{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    margin-bottom:50px;
+}
+
+.story img{
+    flex:1;
+    min-width:300px;
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    border-radius:15px;
+    margin:10px;
+}
+
+.story-text{
+    flex:1;
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px lightgrey;
+    margin:10px;
+}
+
+.story-text h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.story-text p{
+    line-height:1.9;
+    text-align:justify;
+}
+
+/* CARDS */
+.card-section h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* USING MARGIN INSTEAD OF GAP */
+.card{
+    background:white;
+    width:320px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px lightgrey;
+    transition:0.3s;
+
+    margin:12px;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    line-height:1.7;
+    text-align:justify;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    background:#add2f7;
+    color:white;
+    position:fixed;
+    bottom:0;
+    left:0;
+    padding:5px;
+    width:100%;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:700px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    header h1{
+        font-size:40px;
+    }
+
+    .story{
+        flex-direction:column;
+    }
+}
+

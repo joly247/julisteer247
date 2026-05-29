@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Order</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+  background-color: #fafafa;
+}
+
+p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  font-size: 25px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 80px;
+  text-align: left;
+  text-shadow: 2px 2px 5px gray;
+  background-image: url(delicious-food-khmer-noodle-soup-260nw-1675695652.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  background-color: beige;
+}
+
+.navbar a {
+  color:black;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: lightgray;
+  color: black;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+  background-image: url("food-and-drink-pattern-background-vector.jpg");
+
+}
+
+/* Food Card */
+.food-box {
+  background-color: beige;
+  width: 350px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+.food-box h2 {
+  text-align: center;
+}
+
+.food-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Price */
+.price {
+  font-size: 20px;
+  color: darkred;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Button */
+button {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: yellow;
+  color: black;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  padding: 5px;
+  width: 100%;
+}
+.map{
+    width: 80%;
+    max-width: 800px;
+    border: 5px solid #98b8e8;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+    margin: 30px auto;
+}
+.map iframe{
+    width: 100%;
+    height: 300px;
+    border: none;
+}
+/* Responsive */
+@media screen and (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .food-box {
+    width: 100%;
+  }
+}
+
+.map-script p{
+  text-align: center;
+  font-size: 50px;
+  color: whitesmoke;
+  font-family:'Times New Roman', Times, serif;
+  text-shadow: 1px 2px 3px black;
+  background-color: goldenrod;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <h1>Order Delicious Food</h1>
+  <h3>Enjoy Cambodian Traditional Foods</h3>
+</header>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="index.html">HOME</a>
+  <a href="about2.html">ABOUT</a>
+  <a href="food.html">FOOD</a>
+  <a href="#">CONTACT</a>
+</div>
+
+<!-- Food Menu -->
+<div class="container">
+
+  <!-- Food 1 -->
+  <div class="food-box">
+    <h2>Amok Trey</h2>
+    <img src="Fish Amok Recipe.jpeg" alt="Amok Trey" class="food-img">
+
+    <p>
+      A famous Cambodian fish curry cooked with coconut milk and Khmer spices.
+    </p>
+
+    <div class="price">$5.00</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 2 -->
+  <div class="food-box">
+    <h2>Prahok Ktis</h2>
+    <img src="fish.jpeg" alt="Fish" class="food-img">
+
+    <p>
+      Cambodian dip made with fermented fish paste, pork and coconut milk.
+
+    </p>
+
+    <div class="price">$4.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 3 -->
+  <div class="food-box">
+    <h2>Nom Banh Chok</h2>
+    <img src="khmer noodle.jpeg" alt="Nom Banh Chok" class="food-img">
+
+    <p>
+      Traditional Khmer noodles served with fresh vegetables and curry gravy.
+    </p>
+
+    <div class="price">$3.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 4 -->
+  <div class="food-box">
+    <h2>Grill Chicken</h2>
+    <img src="Grill chicken.jpeg" alt="Grill chicken" class="food-img">
+
+    <p>
+      Tender beef served with rice, vegetables, and black pepper lime sauce.
+    </p>
+
+    <div class="price">$10.00</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 5 -->
+  <div class="food-box">
+    <h2>Khmer Red Curry</h2>
+    <img src="red curry.jpg" alt="Khmer Red Curry" class="food-img">
+
+    <p>
+      Creamy red curry cooked with chicken, potatoes, and coconut milk.
+    </p>
+
+    <div class="price">$6.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 6 -->
+  <div class="food-box">
+    <h2>Bay Sach Chrouk</h2>
+    <img src="Bay sach jruk.jpg" alt="Bay Sach Chrouk" class="food-img">
+
+    <p>
+      Grilled pork with rice and pickled vegetables, a Khmer breakfast favorite.
+    </p>
+
+    <div class="price">$4.00</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 7 -->
+  <div class="food-box">
+    <h2>Spring Rolls</h2>
+    <img src="Spring Roll.jpg" alt="Spring Rolls" class="food-img">
+
+    <p>
+      Crispy fried spring rolls served with sweet chili dipping sauce.
+    </p>
+
+    <div class="price">$3.00</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 8 -->
+  <div class="food-box">
+    <h2>Somlor korko</h2>
+    <img src="somlor.jpg" alt="Somlor" class="food-img">
+
+    <p>
+      The combination of variety vegetable made into soup eaten with rice.
+    </p>
+
+    <div class="price">$6.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 9 -->
+  <div class="food-box">
+    <h2>Mango Sticky Rice</h2>
+    <img src="prohok ang.jpeg" alt="" class="food-img">
+
+    <p>
+      Prahok is wrapped in banana leaves and grilled over open flames
+    </p>
+
+    <div class="price">$3.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 10 -->
+  <div class="food-box">
+    <h2>Durian Sticky Rice</h2>
+    <img src="Durian-Sticky-Rice.jpg" alt="Durian-Sticky-Rice" class="food-img">
+
+    <p>
+      Chewy glutinous rice infused with sweet, salted coconut milk mixed with sweet durian
+
+    <div class="price">$2.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 11 -->
+  <div class="food-box">
+    <h2>BorBor Tnort</h2>
+    <img src="Borbor-tnort.jpeg" alt="Borbor-tnort" class="food-img">
+
+    <p>
+      Creamy Cambodian sweet porridge made with rice, coconut milk, and ripe palm fruit
+    </p>
+
+    <div class="price">$2.00</div>
+
+    <button>Order Now</button>
+  </div>
+
+  <!-- Food 12 -->
+  <div class="food-box">
+    <h2>Palm cake</h2>
+    <img src="Ahkor tnort.jpg" alt="Num ahkor tnort" class="food-img">
+
+    <p>
+      Soft and sweet dessert made from palm fruit with chewy texture
+    </p>
+
+    <div class="price">$2.50</div>
+
+    <button>Order Now</button>
+  </div>
+
+</div>
+<div class="map-script">
+  <p>Find us through this map provided below</p>
+</div>
+<div class="map">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1826.1504116411063!2d104.82404466349834!3d11.518793431599851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2skh!4v1779188423632!5m2!1sen!2skh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+
+<!-- in order to add map html link like the above link you should go to google map and click on the 3 lines on the top of the left side and find the share and embed map after that, choose embed map and copy html link. Paste the link in html file anywhere you want to see the map appear! -->
+
+<!-- Footer -->
+
+<footer>
+  Book us via telegram NEANG Chanjoly: 093 246 444
+</footer>
+
+</body>
+</html>
